@@ -1,0 +1,6 @@
+{
+  "name": "MovieBook",
+  "description": "Book • Watch • Enjoy. Curated cinema ticket booking with theatre, showtime, and interactive seat selection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
